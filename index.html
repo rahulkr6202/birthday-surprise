@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday, Sunshine 🌷</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   BASIC SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #fff8fb;
+    color: #573c51;
+    overflow-x: hidden;
+}
+
+:root {
+    --pink: #e88bb7;
+    --dark-pink: #c75d93;
+    --light-pink: #ffe4ef;
+    --purple: #b69ad9;
+    --cream: #fff8fb;
+    --text: #573c51;
+}
+
+button {
+    font-family: 'Nunito', sans-serif;
+    cursor: pointer;
+}
+
+/* =========================
+   BACKGROUND DECORATION
+========================= */
+
+.background-flower {
+    position: fixed;
+    z-index: -1;
+    font-size: 25px;
+    opacity: 0.20;
+    pointer-events: none;
+}
+
+.flower1 {
+    top: 10%;
+    left: 3%;
+}
+
+.flower2 {
+    top: 40%;
+    right: 4%;
+}
+
+.flower3 {
+    bottom: 10%;
+    left: 5%;
+}
+
+.flower4 {
+    top: 70%;
+    right: 8%;
+}
+
+/* =========================
+   WELCOME SCREEN
+========================= */
+
+.welcome {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        #fff0f7,
+        #f8eaff,
+        #fff8e9
+    );
+
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+
+    transition: 0.8s ease;
+}
+
+.welcome.hide {
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.1);
+}
+
+.welcome-flower {
+    font-size: 80px;
+    animation: bounce 2s infinite;
+}
+
+.welcome h1 {
+    font-family: 'Dancing Script', cursive;
+    color: #c75d93;
+    font-size: clamp(42px, 8vw, 75px);
+    margin: 20px 0;
+}
+
+.welcome p {
+    font-size: 17px;
+    color: #86637f;
+    margin-bottom: 25px;
+}
+
+.open-btn {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+
+    background: linear-gradient(
+        135deg,
+        #e88bb7,
+        #b69ad9
+    );
+
+    color: white;
+    font-weight: 800;
+    font-size: 16px;
+
+    box-shadow: 0 8px 25px rgba(199,93,147,0.25);
+    transition: 0.3s;
+}
+
+.open-btn:hover {
+    transform: translateY(-4px) scale(1.05);
+}
+
+/* =========================
+   MAIN WEBSITE
+========================= */
+
+main {
+    display: none;
+}
+
+main.visible {
+    display: block;
+}
+
+section {
+    padding: 90px 7%;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+}
+
+.logo {
+    font-family: 'Dancing Script', cursive;
+    color: #c75d93;
+    font-size: 29px;
+    font-weight: 700;
+}
+
+.nav-text {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #a17b9b;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    text-align: center;
+    position: relative;
+}
+
+.hero-label {
+    color: #c75d93;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.hero-flower {
+    font-size: 85px;
+    margin: 25px 0;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(55px, 9vw, 100px);
+    color: #c75d93;
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    color: #9d81c9;
+}
+
+.hero p {
+    max-width: 650px;
+    margin-top: 25px;
+    font-size: 18px;
+    line-height: 1.9;
+    color: #86637f;
+}
+
+.hero-btn {
+    display: inline-block;
+    text-decoration: none;
+    color: #c75d93;
+    margin-top: 35px;
+    padding: 13px 25px;
+    border: 1px solid #efb9d5;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #ffe4ef;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+
+.section-label {
+    text-align: center;
+    color: #c75d93;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.section-title {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(40px, 6vw, 65px);
+    color: #c75d93;
+    margin: 20px 0;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+    color: #86637f;
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+/* =========================
+   MEMORY GALLERY
+========================= */
+
+.memories-section {
+    background: linear-gradient(
+        180deg,
+        #fff8fb,
+        #fff0f7,
+        #fff8fb
+    );
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.memory {
+    background: white;
+    padding: 14px 14px 20px;
+    border-radius: 8px;
+
+    box-shadow:
+        0 10px 30px rgba(150,90,130,0.12);
+
+    transition: 0.4s;
+}
+
+.memory:nth-child(1) {
+    transform: rotate(-2deg);
+}
+
+.memory:nth-child(2) {
+    transform: rotate(2deg);
+}
+
+.memory:nth-child(3) {
+    transform: rotate(2deg);
+}
+
+.memory:nth-child(4) {
+    transform: rotate(-2deg);
+}
+
+.memory:hover {
+    transform: rotate(0deg) translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(150,90,130,0.2);
+}
+
+.memory img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+
+.memory-caption {
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: 27px;
+    color: #c75d93;
+    padding-top: 18px;
+}
+
+.memory-subcaption {
+    text-align: center;
+    color: #a78aa0;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* =========================
+   SISTER & FRIEND SECTION
+========================= */
+
+.friendship {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.friendship-card {
+    max-width: 900px;
+    margin: auto;
+
+    background: linear-gradient(
+        135deg,
+        #fff0f7,
+        #f5edff
+    );
+
+    border-radius: 30px;
+    padding: 50px 35px;
+    text-align: center;
+
+    border: 1px solid #f5d6e8;
+    box-shadow: 0 15px 40px rgba(190,130,170,0.08);
+}
+
+.friendship-card .big-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.friendship-card h2 {
+    font-family: 'Dancing Script', cursive;
+    color: #c75d93;
+    font-size: clamp(35px, 6vw, 60px);
+    margin-bottom: 25px;
+}
+
+.friendship-card p {
+    color: #86637f;
+    font-size: 17px;
+    line-height: 2;
+    max-width: 700px;
+    margin: auto;
+}
+
+.friendship-tags {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.tag {
+    background: white;
+    color: #c75d93;
+    padding: 10px 18px;
+    border-radius: 50px;
+    font-size: 14px;
+    border: 1px solid #f2d2e3;
+}
+
+/* =========================
+   REASONS CARDS
+========================= */
+
+.reasons {
+    background: #fff4f9;
+}
+
+.reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.reason-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(180,100,150,0.08);
+
+    transition: 0.3s;
+}
+
+.reason-card:hover {
+    transform: translateY(-8px);
+}
+
+.reason-card .icon {
+    font-size: 42px;
+    margin-bottom: 18px;
+}
+
+.reason-card h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 30px;
+    color: #c75d93;
+    margin-bottom: 12px;
+}
+
+.reason-card p {
+    color: #92718b;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* =========================
+   BIRTHDAY LETTER
+========================= */
+
+.letter-section {
+    background: #fffafc;
+}
+
+.letter {
+    max-width: 800px;
+    margin: auto;
+
+    background: white;
+    border: 1px solid #f2d2e3;
+
+    padding: 50px;
+    border-radius: 25px;
+
+    box-shadow: 0 15px 40px rgba(180,100,150,0.1);
+
+    position: relative;
+}
+
+.letter::before {
+    content: "🌷";
+    position: absolute;
+    top: -25px;
+    right: 25px;
+    font-size: 45px;
+}
+
+.letter .letter-icon {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.letter h2 {
+    font-family: 'Dancing Script', cursive;
+    text-align: center;
+    color: #c75d93;
+    font-size: 45px;
+    margin-bottom: 30px;
+}
+
+.letter p {
+    color: #86637f;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.letter .signature {
+    text-align: right;
+    font-family: 'Dancing Script', cursive;
+    color: #c75d93;
+    font-size: 32px;
+    margin-top: 30px;
+}
+
+/* =========================
+   FINAL SURPRISE
+========================= */
+
+.final-section {
+    text-align: center;
+    padding: 100px 7%;
+}
+
+.final-card {
+    max-width: 850px;
+    margin: auto;
+
+    background: linear-gradient(
+        135deg,
+        #ffe4ef,
+        #f1e7ff,
+        #fff2e5
+    );
+
+    border-radius: 30px;
+    padding: 60px 30px;
+
+    box-shadow: 0 15px 45px rgba(180,100,150,0.12);
+}
+
+.final-card .gift {
+    font-size: 85px;
+    animation: bounce 2s infinite;
+}
+
+.final-card h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(40px, 7vw, 70px);
+    color: #c75d93;
+    margin: 25px 0;
+}
+
+.final-card p {
+    color: #86637f;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.surprise-content {
+    display: none;
+    margin-top: 35px;
+    animation: fadeIn 1.2s;
+}
+
+.surprise-content.show {
+    display: block;
+}
+
+.surprise-content h3 {
+    font-family: 'Dancing Script', cursive;
+    color: #c75d93;
+    font-size: 45px;
+    margin-top: 25px;
+}
+
+.surprise-content p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: #a17b9b;
+    background: #fff4f9;
+    line-height: 2;
+}
+
+footer .footer-heart {
+    color: #e88bb7;
+}
+
+/* =========================
+   FLOATING EMOJIS
+========================= */
+
+.float-item {
+    position: fixed;
+    bottom: -50px;
+    z-index: 100;
+    pointer-events: none;
+    animation: floatingUp linear forwards;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes bounce {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+}
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+}
+
+@keyframes floatingUp {
+
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media(max-width: 768px) {
+
+    section {
+        padding: 70px 5%;
+    }
+
+    nav {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .nav-text {
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 25px 15px;
+    }
+
+    .hero-flower {
+        font-size: 70px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .gallery {
+        gap: 18px;
+    }
+
+    .memory img {
+        height: 250px;
+    }
+
+    .memory-caption {
+        font-size: 23px;
+    }
+
+    .friendship-card {
+        padding: 35px 20px;
+    }
+
+    .friendship-card p {
+        font-size: 15px;
+    }
+
+    .reasons-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .letter {
+        padding: 35px 22px;
+    }
+
+    .letter h2 {
+        font-size: 38px;
+    }
+
+    .letter p {
+        font-size: 15px;
+    }
+
+    .final-card {
+        padding: 40px 20px;
+    }
+
+}
+
+@media(max-width: 480px) {
+
+    .gallery {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+    }
+
+    .memory img {
+        height: 350px;
+    }
+
+    .memory:nth-child(n) {
+        transform: rotate(0deg);
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- BACKGROUND FLOWERS -->
+
+<div class="background-flower flower1">🌸</div>
+<div class="background-flower flower2">🌷</div>
+<div class="background-flower flower3">🦋</div>
+<div class="background-flower flower4">🌼</div>
+
+
+<!-- WELCOME SCREEN -->
+
+<div class="welcome" id="welcome">
+
+    <div class="welcome-flower">🌷🎁🌷</div>
+
+    <h1>A Little Birthday Surprise</h1>
+
+    <p>For someone who is a little more than just a friend... 💗</p>
+
+    <button class="open-btn" onclick="openWebsite()">
+        Open Your Surprise ✨
+    </button>
+
+</div>
+
+
+<!-- MAIN -->
+
+<main id="main">
+
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">A Little Piece of Happiness 🌸</div>
+
+    <div class="nav-text">MADE WITH LOVE 🥰</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-label">
+        TODAY IS ALL ABOUT YOU 🌷
+    </div>
+
+    <div class="hero-flower">
+        🎂🌸
+    </div>
+
+    <h1>
+        Happy Birthday<br>
+        <span id="name">Harshita - sis!</span>
+    </h1>
+
+    <p>
+        To the person who is a friend by choice,
+        a sister by heart, and a beautiful reason
+        behind so many smiles. 🙃
+    </p>
+
+    <a href="#memories" class="hero-btn">
+        Let's Relive Our Memories 🌸 ↓
+    </a>
+
+</section>
+
+
+<!-- MEMORIES -->
+
+<section class="memories-section" id="memories">
+
+    <div class="container">
+
+        <div class="section-label">
+            LITTLE MOMENTS • BIG MEMORIES
+        </div>
+
+        <h2 class="section-title">
+            Our Beautiful Memories 📸
+        </h2>
+
+        <p class="section-description">
+            Some pictures are not just pictures...
+            they are little pieces of happiness
+            that we get to keep forever. 🌷
+        </p>
+
+
+        <div class="gallery">
+
+
+            <!-- PHOTO 1 -->
+
+            <div class="memory">
+
+                <img src="images/photo1.png" alt="Memory one">
+
+                <div class="memory-caption">
+                    A smile to remember 😃
+                </div>
+
+                <div class="memory-subcaption">
+                    Happiness looks beautiful on you
+                </div>
+
+            </div>
+
+
+            <!-- PHOTO 2 -->
+
+            <div class="memory">
+
+                <img src="images/photo2.png" alt="Memory two">
+
+                <div class="memory-caption">
+                    Meri bahan in craziness 😄
+                </div>
+
+                <div class="memory-subcaption">
+                    Normal? Never. Fun? Always.
+                </div>
+
+            </div>
+
+
+            <!-- PHOTO 3 -->
+
+            <div class="memory">
+
+                <img src="images/photo3.png" alt="Memory three">
+
+                <div class="memory-caption">
+                    A ladaku sis 🙃
+                </div>
+
+                <div class="memory-subcaption">
+                    One of those memories
+                </div>
+
+            </div>
+
+
+            <!-- PHOTO 4 -->
+
+            <div class="memory">
+
+                <img src="images/photo4.jpeg" alt="Memory four">
+
+                <div class="memory-caption">
+                    Harshita Mishra - ladakin
+                </div>
+
+                <div class="memory-subcaption">
+                    And many more moments to come...
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FRIEND + SISTER -->
+
+<section class="friendship">
+
+    <div class="friendship-card">
+
+        <div class="big-icon">
+            🫶🌷
+        </div>
+
+        <h2>Not Just a Friend...also a dusman 😅</h2>
+
+        <p>
+
+            Some relationships don't need a name.
+
+            <br><br>
+
+            You're that person with whom I can laugh without reason,
+            share random thoughts, create crazy memories,
+            and sometimes act like complete idiots. 😃🙃😄😂
+
+            <br><br>
+
+            Somewhere between friendship and sisterhood,
+            you became someone truly special.
+
+            <br><br>
+
+            You're not my real sister by blood,
+            but definitely a sister by heart.
+
+            <br><br>
+
+            And honestly, life is a little more beautiful
+            because you're a part of it. 😇
+
+        </p>
+
+
+        <div class="friendship-tags">
+
+            <div class="tag">🌸 Sister by Heart</div>
+
+            <div class="tag">😂 Partner in Crime</div>
+
+            <div class="tag">🤗 Forever Friend</div>
+
+            <div class="tag">✨ Motki sis also</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- REASONS -->
+
+<section class="reasons">
+
+    <div class="container">
+
+        <div class="section-label">
+            LITTLE THINGS THAT MAKE YOU SPECIAL
+        </div>
+
+        <h2 class="section-title">
+            Why You're Amazing 🌷
+        </h2>
+
+        <p class="section-description">
+            A few reasons why you deserve all the happiness
+            in the world. 💕
+        </p>
+
+
+        <div class="reasons-grid">
+
+
+            <div class="reason-card">
+
+                <div class="icon">🌸</div>
+
+                <h3>Your Smile</h3>
+
+                <p>
+                    A smile that makes even an ordinary day
+                    feel a little more special.
+                </p>
+
+            </div>
+
+
+            <div class="reason-card">
+
+                <div class="icon">😉</div>
+
+                <h3>Your Heart</h3>
+
+                <p>
+                    Your kindness, your care, and the way
+                    you make people feel comfortable.
+                </p>
+
+            </div>
+
+
+            <div class="reason-card">
+
+                <div class="icon">😂😃</div>
+
+                <h3>Your Madness</h3>
+
+                <p>
+                    Life would be boring without your drama,
+                    random jokes and crazy moments.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LETTER -->
+
+<section class="letter-section">
+
+    <div class="container">
+
+        <div class="section-label">
+            A LITTLE MESSAGE FROM MY HEART 😇
+        </div>
+
+        <h2 class="section-title">
+            ek aur chij For You😃👉
+        </h2>
+
+
+        <div class="letter">
+
+            <div class="letter-icon">
+                👧🌷
+            </div>
+
+            <h2>Dear Birthday Motki,( Harshu sis👧)</h2>
+
+            <p>
+
+                First of all, a very very Happy Birthday to you! 🎂🥳
+
+                <br><br>
+
+                I don't know how to explain it perfectly,
+                but some people just make life better by being in it.
+                And you're one of those people.
+
+                <br><br>
+
+                Thank you for all the laughter, silly conversations,
+                little moments, and memories that will always
+                have a special place in my heart.
+
+                <br><br>
+
+                I hope this new year of your life brings you
+                endless happiness, success, good health,
+                peace of mind, and everything you've ever wished for.
+
+                <br><br>
+
+                May you always have reasons to smile,
+                people who genuinely care about you,
+                and dreams that keep you excited about life.
+
+                <br><br>
+
+                Never change the beautiful person you are.
+                Keep smiling, keep shining,
+                and keep spreading your little magic everywhere. ✨
+
+                <br><br>
+
+                And remember...
+
+                <br><br>
+
+                You may be my friend,
+                but you will always have a special place
+                like a sister in my heart. 🫶
+
+                <br><br>
+
+                Stay happy. Stay crazy.
+                And have the most beautiful birthday ever! 🎀
+
+            </p>
+
+
+            <div class="signature">
+                Your Friend & Brother by Heart 😎☺️
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL SURPRISE -->
+
+<section class="final-section">
+
+    <div class="final-card">
+
+        <div class="gift">
+            🎁
+        </div>
+
+        <h2>One Last Surprise...</h2>
+
+        <p>
+            I saved one final wish just for you.
+            Are you ready? 🌸
+        </p>
+
+
+        <button class="open-btn" onclick="revealSurprise()">
+            Open Your Final Surprise 💝
+        </button>
+
+
+        <div class="surprise-content" id="finalMessage">
+
+            <h3>Happy Birthday, Sunshine! ☀️</h3>
+
+            <p>
+
+                May your life be as beautiful as flowers,
+                as bright as sunshine,
+                and as magical as the dreams in your heart.
+
+                <br><br>
+
+                May you laugh a little louder,
+                love yourself a little more,
+                and never forget how special you are.
+
+                <br><br>
+
+                Wherever life takes us,
+                I hope we always keep making
+                beautiful memories together.
+
+                <br><br>
+
+                You're a friend, a sister.
+
+                <br><br>
+
+                Sending you unlimited hugs,
+                flowers, happiness and love! 🫂🌷
+
+            </p>
+
+            <h3>
+                Many many happy return of the day. Happy Birthday! 🎂💗
+            </h3>
+
+            <div style="font-size:45px; margin-top:25px;">
+                🌸 🤗 🦋 🎂 🎀 🌷
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        Made with lots of smiles & memories
+        <span class="footer-heart">🤗</span>
+    </p>
+
+    <p>
+        For someone who will always be special 🌷
+    </p>
+
+    <p>
+        Happy Birthday once again! 🎂✨
+    </p>
+    <p>
+        Tumhara muhbola bhai.🙃
+    </p>
+    <p>
+        @Rahul_Kumar_Nayak 👨‍💻
+    </p>
+    <p>
+        📲 6202698164
+    </p>
+    <p>Akhada Chowk Bishnugarh, Hazaribagh</p>
+    <p>
+        linked-in profile:- https://www.linkedin.com/in/rahul-kumar-9090a3345
+    </p>
+
+</footer>
+
+
+</main>
+
+
+<script>
+
+/* OPEN WEBSITE */
+
+function openWebsite() {
+
+    document.getElementById("welcome").classList.add("hide");
+
+    document.getElementById("main").classList.add("visible");
+
+    window.scrollTo(0, 0);
+
+    startFloatingFlowers();
+
+}
+
+
+/* FINAL SURPRISE */
+
+function revealSurprise() {
+
+    document.getElementById("finalMessage").classList.add("show");
+
+    createCelebration();
+
+}
+
+
+/* FLOATING FLOWERS AND HEARTS */
+
+function startFloatingFlowers() {
+
+    setInterval(function() {
+
+        let item = document.createElement("div");
+
+        item.className = "float-item";
+
+        let emojis = [
+            "🌸",
+            "💗",
+            "🌷",
+            "🦋",
+            "✨",
+            "💕",
+            "🌼",
+            "🎀"
+        ];
+
+        item.innerHTML =
+            emojis[Math.floor(Math.random() * emojis.length)];
+
+        item.style.left = Math.random() * 100 + "vw";
+
+        item.style.fontSize =
+            (15 + Math.random() * 20) + "px";
+
+        item.style.animationDuration =
+            (5 + Math.random() * 5) + "s";
+
+        document.body.appendChild(item);
+
+        setTimeout(function() {
+            item.remove();
+        }, 10000);
+
+    }, 700);
+
+}
+
+
+/* BIRTHDAY CELEBRATION */
+
+function createCelebration() {
+
+    for (let i = 0; i < 100; i++) {
+
+        let item = document.createElement("div");
+
+        item.className = "float-item";
+
+        let emojis = [
+            "🎉",
+            "🎊",
+            "🤩",
+            "🌸",
+            "✨",
+            "🎀",
+            "🙃",
+            "🦋"
+        ];
+
+        item.innerHTML =
+            emojis[Math.floor(Math.random() * emojis.length)];
+
+        item.style.left = Math.random() * 100 + "vw";
+
+        item.style.top = "-40px";
+
+        item.style.fontSize =
+            (15 + Math.random() * 25) + "px";
+
+        item.style.animationDuration =
+            (3 + Math.random() * 3) + "s";
+
+        document.body.appendChild(item);
+
+        setTimeout(function() {
+            item.remove();
+        }, 7000);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
